@@ -1,0 +1,35 @@
+ body {
+            background-color: lightblue;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .profile-card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            display: inline-block;
+            padding: 30px 40px;
+            margin-top: 40px;
+        }
+
+        h1 {
+            color: navy;
+        }
+
+        p {
+            font-size: 18px;
+            color: darkslategray;
+        }
+
+        .profile-img {
+            width: 120px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            margin-top: 40px;
+            color: #333;
+            font-size: 14px;
+        }
